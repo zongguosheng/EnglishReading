@@ -108,3 +108,10 @@ Of course, sponsorship is not required for use—sharing the project, submitting
 <img width="300" height="390" alt="practice words" src="/public/imgs/zhifubao.png" />
 <img width="300" height="390" alt="practice words" src="/public/imgs/weixin.png" />
 
+echo "# EnglishReading" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/zongguosheng/EnglishReading.git
+git push -u origin main
